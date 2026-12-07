@@ -25,7 +25,7 @@ Commit messages must not carry AI attribution — no model names, no bot email a
 
 **Co-Authored-By for human collaborators stays allowed** — only AI/bot signatures are blocked.
 
-The same applies to **PR bodies**, which the `/ship` pipeline generates from
+The same applies to **PR bodies**, which the `/ttok-ship` pipeline generates from
 [`.github/PULL_REQUEST_TEMPLATE.md`](../../.github/PULL_REQUEST_TEMPLATE.md).
 
 > Scope note: the hook only runs on local commits that go through `core.hooksPath`. Squash-merging from

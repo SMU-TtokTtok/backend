@@ -1,5 +1,5 @@
 ---
-name: ship
+name: ttok-ship
 description: End-to-end automation for ttokttok tasks — GitHub issue, branch, worktree, implementation, verify, commit, push, PR
 aliases: [ship-task]
 argument-hint: "<task description> [--type feature|fix|refactor|chore|test|arch|hotfix]"
@@ -19,7 +19,7 @@ triggers:
 
 # Ship Skill
 
-Callable directly as the `/ship` slash command, or picked up automatically when a prompt matches this skill's `description`.
+Callable directly as the `/ttok-ship` slash command, or picked up automatically when a prompt matches this skill's `description`.
 
 Automates the full `ttokttok` task pipeline described in [`maintenance/HARNESS.md`](../../../maintenance/HARNESS.md):
 
