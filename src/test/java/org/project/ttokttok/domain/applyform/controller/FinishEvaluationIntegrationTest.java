@@ -23,6 +23,7 @@ import org.project.ttokttok.domain.applicant.domain.enums.PhaseStatus;
 import org.project.ttokttok.domain.applicant.domain.enums.StudentStatus;
 import org.project.ttokttok.domain.applicant.domain.json.Answer;
 import org.project.ttokttok.domain.applyform.domain.ApplyForm;
+import org.project.ttokttok.domain.applyform.domain.RecruitStatePolicy;
 import org.project.ttokttok.domain.applyform.domain.enums.ApplicableGrade;
 import org.project.ttokttok.domain.applyform.domain.enums.ApplyFormStatus;
 import org.project.ttokttok.domain.applyform.domain.enums.QuestionType;
@@ -74,8 +75,9 @@ class FinishEvaluationIntegrationTest {
     }
 
     private ApplyForm persistForm(boolean recruiting) {
-        ApplyForm form = ApplyForm.createApplyForm(club, false, LocalDate.of(2026, 11, 1),
-                LocalDate.of(2026, 11, 30), null, null, 10, Set.of(ApplicableGrade.FIRST_GRADE),
+        LocalDate today = RecruitStatePolicy.today();
+        ApplyForm form = ApplyForm.createApplyForm(club, false, today.minusDays(1),
+                today.plusDays(10), null, null, 10, Set.of(ApplicableGrade.FIRST_GRADE),
                 "form", "subtitle", List.of(new Question("q1", "지원 동기", null,
                         QuestionType.LONG_ANSWER, false, List.of())));
         if (!recruiting) {
