@@ -1,6 +1,6 @@
 # Rule: Commit Granularity
 
-> Indexed from [`AGENTS.md`](../../AGENTS.md) → Git Conventions. Applied by the `/ship` pipeline ([`.claude/skills/ship/SKILL.md`](../../.claude/skills/ship/SKILL.md)) and by [`maintenance/HARNESS.md`](../../maintenance/HARNESS.md) step 5.
+> Indexed from [`AGENTS.md`](../../AGENTS.md) → Git Conventions. Applied by the `/ttok-ship` pipeline ([`.claude/skills/ttok-ship/SKILL.md`](../../.claude/skills/ttok-ship/SKILL.md)) and by [`maintenance/HARNESS.md`](../../maintenance/HARNESS.md) step 5.
 >
 > Unlike the other git rules here, this one is **not** hook-enforced — see [Why no hook](#why-no-hook).
 
