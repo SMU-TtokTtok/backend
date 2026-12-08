@@ -435,19 +435,19 @@ class ApplyFormAdminServiceTest {
         }
 
         @Test
-        @DisplayName("모집 기간이 시작일의 3개월 뒤 같은 날을 넘으면 거절한다")
-        void rejectsRecruitPeriodOverThreeMonths() {
+        @DisplayName("모집 기간이 시작일의 6개월 뒤 같은 날을 넘으면 거절한다")
+        void rejectsRecruitPeriodOverSixMonths() {
             givenExistingClub();
-            assertRejected(validRequest().recruitEndDate(RECRUIT_START.plusMonths(3).plusDays(1)).build(),
+            assertRejected(validRequest().recruitEndDate(RECRUIT_START.plusMonths(6).plusDays(1)).build(),
                     ErrorMessage.RECRUIT_PERIOD_TOO_LONG);
         }
 
         @Test
-        @DisplayName("모집 기간이 정확히 3개월이면 생성된다 - 경계값")
-        void allowsRecruitPeriodOfExactlyThreeMonths() {
+        @DisplayName("모집 기간이 정확히 6개월이면 생성된다 - 경계값")
+        void allowsRecruitPeriodOfExactlySixMonths() {
             givenCreatableClub();
-            applyFormAdminService.createApplyForm(validRequest().recruitEndDate(RECRUIT_START.plusMonths(3)).build());
-            assertThat(savedApplyForm().getApplyEndDate()).isEqualTo(RECRUIT_START.plusMonths(3));
+            applyFormAdminService.createApplyForm(validRequest().recruitEndDate(RECRUIT_START.plusMonths(6)).build());
+            assertThat(savedApplyForm().getApplyEndDate()).isEqualTo(RECRUIT_START.plusMonths(6));
         }
     }
 

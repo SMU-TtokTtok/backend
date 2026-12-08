@@ -40,7 +40,7 @@ public interface ClubAdminApiDocs {
                     - 이미지는 JPG, PNG, WEBP 형식만 지원됩니다.
                     - 수정 사항에 포함되지 않는 필드는 NULL이 아닌, 포함하지 말아주세요.
                     - 모집 정보(기간, 학년, 인원)는 활성 폼에 반영되고, 바꾸지 않은 값과 합친 기간으로 검증합니다.
-                      모집 기간은 최대 3개월(400 `RECRUIT_PERIOD_TOO_LONG`)이고, 지원서가 제출된 폼은 시작일을 바꿀 수 없습니다(409 `APPLY_START_DATE_LOCKED`).
+                      모집 기간은 최대 6개월(400 `RECRUIT_PERIOD_TOO_LONG`)이고, 지원서가 제출된 폼은 시작일을 바꿀 수 없습니다(409 `APPLY_START_DATE_LOCKED`).
                     
                     **열거형**:
                     - clubType:

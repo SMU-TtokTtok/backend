@@ -97,7 +97,7 @@ public enum ErrorMessage {
     ACTIVE_APPLY_FORM_NOT_FOUND("활성화된 지원 폼을 찾을 수 없습니다.", HttpStatus.NOT_FOUND),
     ALREADY_ACTIVE_APPLY_FORM_EXISTS("이미 활성화된 지원폼이 존재합니다.", HttpStatus.BAD_REQUEST),
     // 지원 폼 입력값 규칙 (400)
-    RECRUIT_PERIOD_TOO_LONG("모집 기간은 최대 3개월까지 설정할 수 있습니다.", HttpStatus.BAD_REQUEST),
+    RECRUIT_PERIOD_TOO_LONG("모집 기간은 최대 6개월까지 설정할 수 있습니다.", HttpStatus.BAD_REQUEST),
     APPLY_FORM_GRADES_REQUIRED("모집 대상 학년을 1개 이상 선택해 주세요.", HttpStatus.BAD_REQUEST),
     APPLY_FORM_QUESTIONS_REQUIRED("질문을 1개 이상 추가해 주세요.", HttpStatus.BAD_REQUEST),
     APPLY_FORM_MAX_COUNT_INVALID("모집 인원은 1명 이상이어야 합니다.", HttpStatus.BAD_REQUEST),

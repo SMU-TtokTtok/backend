@@ -20,7 +20,7 @@ import org.project.ttokttok.global.exception.ErrorMessage;
 public final class ApplyFormInputPolicy {
 
     /** 모집 기간 최대 길이(개월). 마감일은 시작일의 이 개월 수 뒤 같은 날까지 허용한다. */
-    public static final int MAX_RECRUIT_MONTHS = 3;
+    public static final int MAX_RECRUIT_MONTHS = 6;
     private static final int MIN_APPLY_COUNT = 1;
 
     private ApplyFormInputPolicy() {
