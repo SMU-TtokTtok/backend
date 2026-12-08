@@ -131,26 +131,26 @@ class ApplyFormTest {
         }
 
         @Test
-        @DisplayName("모집 기간은 시작일의 3개월 뒤 같은 날까지 허용한다")
-        void updateApplyInfo_AllowsUpToThreeMonths() {
+        @DisplayName("모집 기간은 시작일의 6개월 뒤 같은 날까지 허용한다")
+        void updateApplyInfo_AllowsUpToSixMonths() {
             // given
             ApplyForm applyForm = createDefaultApplyForm();
 
             // when
-            applyForm.updateApplyInfo(null, LocalDate.of(2026, 10, 1), null, null);
+            applyForm.updateApplyInfo(null, LocalDate.of(2027, 1, 1), null, null);
 
             // then
-            assertThat(applyForm.getApplyEndDate()).isEqualTo(LocalDate.of(2026, 10, 1));
+            assertThat(applyForm.getApplyEndDate()).isEqualTo(LocalDate.of(2027, 1, 1));
         }
 
         @Test
-        @DisplayName("모집 기간이 3개월을 넘으면 거절한다")
-        void updateApplyInfo_RejectsOverThreeMonths() {
+        @DisplayName("모집 기간이 6개월을 넘으면 거절한다")
+        void updateApplyInfo_RejectsOverSixMonths() {
             // given
             ApplyForm applyForm = createDefaultApplyForm();
 
             // when & then
-            assertThatThrownBy(() -> applyForm.updateApplyInfo(null, LocalDate.of(2026, 10, 2), null, null))
+            assertThatThrownBy(() -> applyForm.updateApplyInfo(null, LocalDate.of(2027, 1, 2), null, null))
                     .isInstanceOf(ApplyFormRuleException.class)
                     .hasMessage(ErrorMessage.RECRUIT_PERIOD_TOO_LONG.getMessage());
         }
